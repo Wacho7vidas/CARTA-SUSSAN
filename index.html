@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Feliz Cumpleaños #20, Sussan</title>
+  <title>Feliz Cumpleaños #19, Sussan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -575,10 +575,10 @@
           <div class="envelope-front"></div>
           <div class="envelope-label">
             <h2>Para Sussan</h2>
-            <p>En tus 20 años</p>
+            <p>En tus 19 años</p>
           </div>
         </div>
-        <div class="wax-seal">20</div>
+        <div class="wax-seal">19</div>
       </div>
       <p class="envelope-hint">Toca el sello para abrir tu carta</p>
     </section>
@@ -589,12 +589,12 @@
         <button class="step-btn active" data-step="0">1. Carta</button>
         <button class="step-btn" data-step="1">2. Recuerdos</button>
         <button class="step-btn" data-step="2">3. Mensaje</button>
-        <button class="step-btn" data-step="3">4. Tus 20</button>
+        <button class="step-btn" data-step="3">4. Tus 19</button>
       </nav>
 
       <!-- Paso 1: Carta -->
       <div class="panel active" data-panel="0">
-        <h1 class="panel-title">Feliz cumpleaños #20, Sussan</h1>
+        <h1 class="panel-title">Feliz cumpleaños #19, Sussan</h1>
         <p class="panel-subtitle">Con cariño, respeto y gratitud</p>
         <div class="letter-text" id="letterText"></div>
         <div class="letter-actions">
@@ -647,7 +647,7 @@
         <p class="panel-subtitle">Toca cada vela o usa el botón y pide un deseo</p>
         <div class="cake-stage">
           <div class="cake">
-            <div class="age-topper">20</div>
+            <div class="age-topper">19</div>
             <div class="candles" id="candles">
               <div class="candle"><span class="flame"></span></div>
               <div class="candle"><span class="flame"></span></div>
@@ -694,13 +694,13 @@
     }
 
     /* Data */
-    const letterContent = `Hoy cumples 20 años y, aunque ya no caminemos juntos, no quería dejar pasar este día sin desearte lo mejor con total sinceridad.
+    const letterContent = `Hoy cumples 19 años y, aunque ya no caminemos juntos, no quería dejar pasar este día sin desearte lo mejor con total sinceridad.
 
 Me encanta tu humor, tu risa y esa forma tan tuya de amar y cuidar. Siempre voy a agradecer nuestras tardes jugando, cómo estabas ahí en mis crisis existenciales y el refugio que fuiste en tantos momentos.
 
 Tienes detalles que se te quedan grabados a cualquiera: lo mucho que quieres a los perros, los tallarines con salchicha, el básquet y aquel recuerdo de cuando empezaste a jugar vóley conmigo. Verte en Medicina Veterinaria habla de lo noble que eres.
 
-Respeto por completo tu etapa actual y tu decisión de ser feliz con alguien más. No escribo esto para incomodarte, sino para decirte gracias y ojalá estos 20 te traigan paz, salud, metas cumplidas y todo el amor bonito que mereces.
+Respeto por completo tu etapa actual y tu decisión de ser feliz con alguien más. No escribo esto para incomodarte, sino para decirte gracias y ojalá estos 19 te traigan paz, salud, metas cumplidas y todo el amor bonito que mereces.
 
 Feliz cumpleaños, Sussan.`;
 
@@ -717,7 +717,7 @@ Feliz cumpleaños, Sussan.`;
       },
       {
         src: 'foto3.jpg',
-        title: 'Tus 20 años',
+        title: 'Tus 19 años',
         note: 'Te deseo una etapa increíble, llena de luz, tranquilidad y sueños cumplidos.'
       }
     ];
@@ -884,7 +884,7 @@ Feliz cumpleaños, Sussan.`;
       const allOut = Array.from(candles).every(c => c.classList.contains('out'));
       if (allOut && !celebrated) {
         celebrated = true;
-        wishMsg.textContent = '¡Feliz cumpleaños #20, Sussan! Que todo lo bonito te alcance siempre.';
+        wishMsg.textContent = '¡Feliz cumpleaños #19, Sussan! Que todo lo bonito te alcance siempre.';
         launchConfetti();
       }
     }
